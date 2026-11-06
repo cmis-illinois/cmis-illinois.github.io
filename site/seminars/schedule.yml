@@ -1,0 +1,10 @@
+# One entry per talk. The Seminars page renders the schedule from this file.
+# Fields: date (YYYY-MM-DD) · author = speaker · title · description = abstract (optional)
+#         href = slides or a page, once there is one (optional)
+#
+# Replace the [] below with entries like:
+# - date: 2027-01-27
+#   author: "Speaker name"
+#   title: "Talk title"
+#   description: "One-paragraph abstract."
+[]

@@ -1,0 +1,21 @@
+---
+title: "People"
+listing:
+  - id: board
+    contents: board.yml
+    type: grid
+    grid-columns: 3
+    fields: [image, title, subtitle, description]
+    image-placeholder: ../assets/person-placeholder.svg
+    image-height: 220px
+    sort: false
+---
+
+**Members** are everyone who takes part in the seminar series, faculty and students. The **founding board** organizes the group.
+
+## Founding board
+
+::: {#board}
+:::
+
+<!-- A members section (students and faculty in the series) is added once the series starts. -->

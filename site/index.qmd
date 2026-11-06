@@ -1,0 +1,42 @@
+---
+pagetitle: "Home"
+page-layout: full
+---
+
+<!-- Draft text; it follows identity/identity.md as that settles. -->
+
+::: {.page-wrap}
+
+::: {.opening}
+[Name pending · University of Illinois Urbana-Champaign]{.eyebrow}
+
+# What happens when distinct physical systems meet
+
+[Architected materials that reshape the flows around them. Building blocks that assemble into behavior no single block suggests. Flows whose phases and particles move unlike any single-phase analog.]{.tagline}
+:::
+
+<!-- Imagery: a row of three figures from the members' own work goes here once we have them (forms/intake.md, question 7). -->
+
+We are faculty and students at the University of Illinois Urbana-Champaign who study **interactions**: systems that come together to produce behavior you can't get by studying each piece separately and stitching the results together. Today our work centers on fluids, solids and the materials between them; over time, any setting where systems have to be understood together.
+
+## Why interactions
+
+Each of these systems is complex in its own right, and each has a mature field with its own language and tools. Those tools drive progress within a field, and they become barriers when two systems meet, each with built-in approaches of its own. More and more of what's left to understand in the physical world, and to build in the engineered one, sits at these meeting points.
+
+So we've built a community that cuts across those fields on purpose: we learn each other's languages, build a common one, and start collaborations that no single field would.
+
+## Current focus
+
+::: {.dash-list}
+- **Fluid–material interactions** — emergent behavior when flows and materials respond to each other.
+- **Metamaterials in flows** — architected materials that sense and shape flows, in aerodynamics and beyond: hydrodynamic, microfluidic and biomedical settings.
+- **Granular media** — how granular assemblies flow, and how metamaterials can mediate that flow.
+:::
+
+::: {.next-seminar}
+[Spring 2027]{.eyebrow}
+
+**Seminar series.** Talks by students and faculty, followed by discussion. Dates and room coming soon. [See Seminars →](seminars/index.qmd)
+:::
+
+:::

@@ -1,0 +1,31 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  # Placeholder until the members' vote; it also sets the browser tab and the navbar.
+  title: "Name pending"
+  description: "A community at Illinois studying how distinct physical systems interact."
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: people/index.qmd
+        text: People
+      - href: seminars/index.qmd
+        text: Seminars
+  page-footer:
+    left: "University of Illinois Urbana-Champaign"
+    right:
+      - text: "Get in touch"
+        href: seminars/index.qmd#how-to-take-part   # → the contact form, once it exists
+
+format:
+  html:
+    theme: [default, styles/theme.scss]
+    toc: false
+    anchor-sections: false
+    smooth-scroll: true
+    # Keeps search engines away while the site is live but rough. Remove at launch.
+    include-in-header:
+      text: '<meta name="robots" content="noindex, nofollow">'

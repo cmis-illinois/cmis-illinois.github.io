@@ -1,0 +1,34 @@
+---
+title: "Seminars"
+listing:
+  - id: schedule
+    contents: schedule.yml
+    type: table
+    fields: [date, author, title]
+    field-display-names:
+      author: "Speaker"
+      title: "Talk"
+    sort: "date"
+    date-format: "ddd, MMM D"
+    sort-ui: false
+    filter-ui: false
+---
+
+Alongside informal exchanges, the group meets for a seminar series. **Each meeting is one talk, by a graduate student or a faculty member, followed by discussion** — a way to learn each other's fields, build a common language and find new collaborations.
+
+<!-- Format and cadence pending the group's decision; update this paragraph once settled. -->
+
+## Spring 2027
+
+[Day, time and room to be announced.]{.text-muted}
+
+::: {#schedule}
+:::
+
+## How to take part
+
+**Illinois students and faculty:** the series is open to anyone working on interacting systems. Talk to any member, or [get in touch]{.contact-link}.
+
+**Visitors:** we'd be glad to hear from you — [get in touch]{.contact-link}.
+
+<!-- Replace each [get in touch]{.contact-link} with [get in touch](<Google Form URL>) once the contact form exists (forms/contact.md). -->

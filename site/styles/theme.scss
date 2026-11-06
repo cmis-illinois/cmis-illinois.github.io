@@ -1,0 +1,96 @@
+/*-- scss:defaults --*/
+
+// Illinois brand palette (brand.illinois.edu), used as accents on white.
+// Fonts: the Illinois web fonts — Montserrat (headings), Source Sans 3 (body), Georgia (taglines).
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Source+Sans+3:wght@400;600&display=swap");
+
+$illini-blue:   #13294B;
+$illini-orange: #FF5F05;
+$storm:         #707372;
+$storm-80:      #C6C7C6;
+
+$body-bg: #FFFFFF;
+$body-color: #1f2937;
+$primary: $illini-blue;
+$link-color: $illini-blue;
+$text-muted: $storm;
+
+$font-family-sans-serif: "Source Sans 3", "Source Sans Pro", system-ui, -apple-system, "Segoe UI", sans-serif;
+$headings-font-family: "Montserrat", "Source Sans 3", system-ui, sans-serif;
+$headings-font-weight: 700;
+$font-size-root: 18px;
+$line-height-base: 1.65;
+
+$navbar-bg: #FFFFFF;
+$navbar-fg: $illini-blue;
+$navbar-hl: $illini-orange;
+$footer-bg: #FFFFFF;
+$footer-fg: $storm;
+
+/*-- scss:rules --*/
+
+// Header: slim and white, a hairline rule
+.navbar { border-bottom: 1px solid $storm-80; box-shadow: none; padding-top: .35rem; padding-bottom: .35rem; }
+.navbar-brand .navbar-title { font-family: $headings-font-family; font-weight: 700; color: $illini-blue; }
+.navbar .nav-link { font-family: $headings-font-family; font-weight: 600; font-size: .9rem; }
+
+h1, h2, h3 { color: $illini-blue; letter-spacing: -0.01em; }
+h2 { margin-top: 2.75rem; border-bottom: none; font-size: 1.45rem; }
+
+a { text-decoration-color: rgba($illini-orange, .7); text-underline-offset: 3px; }
+a:hover { text-decoration-color: $illini-orange; }
+
+.eyebrow {
+  display: block;
+  color: $illini-orange;
+  font-family: $headings-font-family;
+  font-size: .72rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase;
+}
+
+// Home
+.page-wrap { max-width: 760px; margin: 0 auto; padding: 0 1rem 4rem; }
+
+.opening { padding: 4.5rem 0 2.5rem; }
+.opening h1 {
+  font-size: clamp(2.1rem, 5vw, 3.2rem);
+  line-height: 1.12;
+  margin: .9rem 0 1.25rem;
+  border: none;
+}
+.tagline {
+  display: block;
+  font-family: Georgia, "Times New Roman", serif;
+  font-style: italic;
+  font-size: 1.22rem;
+  line-height: 1.55;
+  color: $storm;
+}
+
+// Em-dash lists
+.dash-list ul { list-style: none; padding-left: 0; }
+.dash-list li { position: relative; padding-left: 1.8rem; margin-bottom: .9rem; }
+.dash-list li::before { content: "—"; position: absolute; left: 0; color: $illini-orange; font-weight: 700; }
+.dash-list strong { color: $illini-blue; }
+
+.next-seminar {
+  margin-top: 2.75rem;
+  border: 1px solid $storm-80;
+  border-left: 3px solid $illini-orange;
+  padding: 1.1rem 1.4rem;
+  p { margin: .35rem 0 0; }
+}
+
+// People cards
+.quarto-listing .card { border: 1px solid $storm-80; border-radius: 4px; box-shadow: none; }
+.quarto-listing .card-img-top { object-fit: cover; object-position: center 25%; }
+.quarto-listing .card-title { font-family: $headings-font-family; color: $illini-blue; font-weight: 700; }
+.quarto-listing .card-subtitle { color: $storm; font-size: .92rem; }
+
+// Seminars table
+.quarto-listing-table th { font-family: $headings-font-family; color: $illini-blue; font-size: .9rem; }
+
+// Placeholder contact links until the form exists
+.contact-link { color: $storm; font-style: italic; }
+
+// Footer: quiet
+.nav-footer { border-top: 1px solid $storm-80; font-size: .88rem; }
