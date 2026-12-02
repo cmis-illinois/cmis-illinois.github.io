@@ -1,6 +1,6 @@
 # Contact form
 
-*The questions for our Google Form for anyone who wants to get in touch. The site links to it from Seminars ("How to take part") and the footer ("Get in touch"). **Settings:** don't collect emails automatically (visitors may not have Google accounts; question 2 asks instead) · turn on email notifications for new responses (Responses → ⋮ → Get email notifications) · link the responses to a Sheet.*
+*The questions for our Google Form for anyone who wants to get in touch. The site links to it from the Join us page, which Seminars and the footer point to. **Settings:** don't collect emails automatically (visitors may not have Google accounts; question 2 asks instead) · turn on email notifications for new responses (Responses → ⋮ → Get email notifications); they go to Andres for now, and to whoever runs onboarding once that role exists · link the responses to a Sheet.*
 
 ---
 

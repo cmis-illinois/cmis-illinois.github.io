@@ -1,0 +1,36 @@
+---
+title: "Focus areas"
+---
+
+<!-- One figure per area, from our own work, with a caption and credit. To add one, put the resized image in assets/figures/ (≤1600 px) and replace the area's placeholder <div class="figure-ph ..."> with:
+![Caption. *Credit: Name.*](../assets/figures/<file>){.area-fig} -->
+
+Today our work centers on fluids, solids and the materials between them — four areas, each of them a meeting point of fields that usually stay apart.
+
+## Flows and architected materials
+
+::: {.figure-ph .ph-flows}
+:::
+
+Metamaterials and architected structures that sense, respond to and reshape flows, in aerodynamic, hydrodynamic, microfluidic and biomedical settings.
+
+## Collective behavior of building blocks
+
+::: {.figure-ph .ph-blocks}
+:::
+
+Assemblies of units, from unit cells to grains, whose global behavior is not the sum of its parts; how granular media flow, and how architected materials can mediate that flow.
+
+## Multiphase, particle-laden and porous flows
+
+::: {.figure-ph .ph-multiphase}
+:::
+
+Flows whose character comes from the interaction of their phases, particles or pore structure.
+
+## Designing interacting systems
+
+::: {.figure-ph .ph-design}
+:::
+
+Optimization of coupled systems, including topology optimization with fluid–structure interaction and the design of metamaterials for flows.

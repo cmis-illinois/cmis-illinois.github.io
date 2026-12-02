@@ -6,10 +6,7 @@
 
 ## Name
 
-The three finalists in our vote:
-- *Center for Mechanics of Interacting Systems*
-- *Center for Interacting Physical Systems*
-- *Center for Mechanics of Interaction*
+**Center for Mechanics of Interacting Systems** — chosen by our vote in November 2026.
 
 ## Who we are
 
@@ -34,14 +31,17 @@ We think those barriers will matter more over time. More and more of what is lef
 
 ## Why take part
 
-- **An audience outside your field.** Presenting to people who don't share your vocabulary sharpens what you're really claiming, and shows you where your work connects.
-- **For students:** a cross-disciplinary audience for your research, and a cohort of students in neighboring fields.
-- **A way across fields.** When your problem reaches into another field, you'll know people who speak its language.
-- **Collaborations without pressure.** They come from conversations, not assignments.
+**A field is forming where our disciplines meet, and we want to build it together.** Fluids, solids, materials and structures each grew into a field of its own, with its own language, tools and community. The problems where they meet have a common character, but the fields that could take them on have grown apart.
+
+- **Step outside the field you already know deeply.** Bring your expertise to problems no single field owns, and come back with new questions for your own work.
+- **Reconnect fields that belong together.** Flow, structure, materials and design are deeply connected in the physical world, even where our disciplines have drifted apart.
+- **Open new, fundable directions.** Many of the most compelling problems now sit across these boundaries, and so do the opportunities to pursue them. This is where you find the people to do that with.
+- **Help establish a cohesive field.** A shared language, joint courses, workshops and conference sessions — the things that turn overlapping interests into a field, and that are far easier to build together.
+- **For students:** a cross-disciplinary audience for your research, and a cohort in neighboring fields — the people you'll build this field with.
 
 ## Who's a member
 
-**Membership is participation:** faculty, postdocs and students who take part in the seminar series are members. **A founding board of faculty organizes the group:** Andres Goza and Fabien Evrard (Aerospace Engineering), Katie Matlack and Varda Hagh (Mechanical Science and Engineering), and Xiaojia Shelly Zhang (Civil and Environmental Engineering). **To join,** come to a seminar or get in touch.
+**Membership is participation:** faculty, postdocs and students who take part in our seminar series are members — there's nothing to sign up for. **To join,** come to a seminar or get in touch with Andres Goza.
 
 ## Focus areas
 

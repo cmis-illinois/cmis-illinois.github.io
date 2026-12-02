@@ -1,11 +1,11 @@
 # Onboarding students
 
-*Each of us onboards our own students. Once a batch is in, I'll post a welcome in Slack.*
+*Each PI onboards their own students. Once a batch is in, Andres posts a welcome in Slack.*
 
 ## What "onboarded" means — a checklist for each PI
 
-- [ ] **Added to the Slack workspace** (*physics-of-interacting-systems*). Ask me for the invite link.
-- [ ] **Their email sent to me**, so they're on the spring calendar invite.
+- [ ] **Added to the Slack workspace** (*physics-of-interacting-systems*). Ask Andres for the invite link.
+- [ ] **Their email sent to Andres**, so they're on the spring calendar invite.
 - [ ] **Told what the group is** — a sentence or two from you, or the site's Home text once it exists.
 - [ ] **Asked whether they'd give a spring talk**, and which half of the semester suits them.
 - [ ] **Told the one norm:** Slack is for conversation; the schedule and anything that should last live on the site.

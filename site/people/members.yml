@@ -1,24 +1,28 @@
-# The founding board. Filled from the intake form (forms/intake.md at the repo root).
+# Our members. Filled from the People-page form (forms/intake.md at the repo root).
 # Fields: title = name as shown · subtitle = title and department · description = the one line
 #         image = assets/people/<lastname>.jpg (resized; see README) · href = their link
-# Bracketed text is a placeholder until the intake comes back.
+# Bracketed text is a placeholder until the form comes back.
 
 - title: "Andres Goza"
   subtitle: "Aerospace Engineering"
-  description: "[one line from the intake]"
+  description: "[one line from the form]"
 
 - title: "Katie Matlack"
   subtitle: "Mechanical Science and Engineering"
-  description: "[one line from the intake]"
+  description: "[one line from the form]"
 
 - title: "Varda Hagh"
   subtitle: "Mechanical Science and Engineering"
-  description: "[one line from the intake]"
+  description: "[one line from the form]"
 
 - title: "Xiaojia Shelly Zhang"
   subtitle: "Civil & Environmental Engineering"
-  description: "[one line from the intake]"
+  description: "[one line from the form]"
 
 - title: "Fabien Evrard"
   subtitle: "Aerospace Engineering"
-  description: "[one line from the intake]"
+  description: "[one line from the form]"
+
+- title: "Wenjie Zhou"
+  subtitle: "Materials Science and Engineering"
+  description: "[one line from the form]"

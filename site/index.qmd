@@ -8,35 +8,52 @@ page-layout: full
 ::: {.page-wrap}
 
 ::: {.opening}
-[Name pending · University of Illinois Urbana-Champaign]{.eyebrow}
+[University of Illinois Urbana-Champaign]{.eyebrow}
 
-# What happens when distinct physical systems meet
+# Center for Mechanics of Interacting Systems
 
-[Architected materials that reshape the flows around them. Building blocks that assemble into behavior no single block suggests. Flows whose phases and particles move unlike any single-phase analog.]{.tagline}
+[What happens when distinct physical systems meet — and the behavior that emerges when they do.]{.tagline}
 :::
 
-<!-- Imagery: a row of three figures from the members' own work goes here once we have them (forms/intake.md, question 7). -->
+We are a community of faculty and students who study **what happens when distinct physical systems interact**, and the behavior that can't be understood by studying each system on its own and stitching the pieces together.
 
-We are faculty and students at the University of Illinois Urbana-Champaign who study **interactions**: systems that come together to produce behavior you can't get by studying each piece separately and stitching the results together. Today our work centers on fluids, solids and the materials between them; over time, any setting where systems have to be understood together.
+Architected materials that respond to the flows around them, and reshape them. Building blocks that assemble into collective behavior none of them shows alone. Flows laden with particles, bubbles or droplets, or threading through porous media. Structures designed for how they will interact with their surroundings. Today our work centers on fluids, solids and the materials between them; over time, any setting where systems have to be understood together.
+
+<!-- Image tiles: one figure from our own work per focus area. To add one, put the resized image in assets/figures/ and replace the tile's placeholder <div class="tile-img ..."> with <img class="tile-img" src="assets/figures/<file>" alt="...">. -->
+
+::: {.tiles}
+[<span class="tile-img ph-flows"></span><span class="tile-label">Flows and architected materials</span>](focus-areas/index.qmd#flows-and-architected-materials){.tile}
+[<span class="tile-img ph-blocks"></span><span class="tile-label">Collective behavior of building blocks</span>](focus-areas/index.qmd#collective-behavior-of-building-blocks){.tile}
+[<span class="tile-img ph-multiphase"></span><span class="tile-label">Multiphase, particle-laden and porous flows</span>](focus-areas/index.qmd#multiphase-particle-laden-and-porous-flows){.tile}
+[<span class="tile-img ph-design"></span><span class="tile-label">Designing interacting systems</span>](focus-areas/index.qmd#designing-interacting-systems){.tile}
+:::
 
 ## Why interactions
 
-Each of these systems is complex in its own right, and each has a mature field with its own language and tools. Those tools drive progress within a field, and they become barriers when two systems meet, each with built-in approaches of its own. More and more of what's left to understand in the physical world, and to build in the engineered one, sits at these meeting points.
+Each system we study is complex in its own right, with a mature field behind it. Those fields have built rigorous languages and tools — and those tools become barriers when two systems meet, each arriving with its own built-in approach. More and more of what is left to understand in the physical world, and to build in the engineered one, sits where different systems come together.
 
-So we've built a community that cuts across those fields on purpose: we learn each other's languages, build a common one, and start collaborations that no single field would.
+So our community deliberately cuts across fields that usually stay apart.
 
-## Current focus
+## What we do together
 
 ::: {.dash-list}
-- **Fluid–material interactions** — emergent behavior when flows and materials respond to each other.
-- **Metamaterials in flows** — architected materials that sense and shape flows, in aerodynamics and beyond: hydrodynamic, microfluidic and biomedical settings.
-- **Granular media** — how granular assemblies flow, and how metamaterials can mediate that flow.
+- **Get to know each other's work and ways of thinking** — through informal exchanges and a regular seminar series where students and faculty present.
+- **Build a common language,** so people from different fields can pose one question together.
+- **Start collaborations** that grow out of those conversations.
+- **Over time, shape how this area is taught and shared** — courses, workshops and conference sessions built around interacting systems.
 :::
 
+::: {.callout-row}
 ::: {.next-seminar}
 [Spring 2027]{.eyebrow}
 
-**Seminar series.** Talks by students and faculty, followed by discussion. Dates and room coming soon. [See Seminars →](seminars/index.qmd)
+**Our seminar series starts in late January.** [See Seminars →](seminars/index.qmd)
+:::
+::: {.next-seminar}
+[Join us]{.eyebrow}
+
+**A field is forming where our disciplines meet.** [Why take part, and how →](join/index.qmd)
+:::
 :::
 
 :::

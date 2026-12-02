@@ -14,21 +14,23 @@ listing:
     filter-ui: false
 ---
 
-Alongside informal exchanges, the group meets for a seminar series. **Each meeting is one talk, by a graduate student or a faculty member, followed by discussion** — a way to learn each other's fields, build a common language and find new collaborations.
+Our seminar series is the regular place where faculty and students across our fields present their work, learn each other's language, and find the overlaps that could grow into joint work. **It starts in late January 2027.**
 
-<!-- Format and cadence pending the group's decision; update this paragraph once settled. -->
+## How it works
+
+::: {.dash-list}
+- **Every other week, noon to 1 pm** — bring your lunch.
+- **Each meeting is two 30-minute slots,** used differently from week to week: a visiting speaker's full-hour talk, two talks by senior students, a discussion led by a faculty member with small breakout groups, and more.
+- **The first meeting** opens with short overviews from our faculty, then everyone in the room plans the rest of the semester together.
+:::
 
 ## Spring 2027
 
-[Day, time and room to be announced.]{.text-muted}
+[Day, room and start date to be announced.]{.text-muted}
 
 ::: {#schedule}
 :::
 
 ## How to take part
 
-**Illinois students and faculty:** the series is open to anyone working on interacting systems. Talk to any member, or [get in touch]{.contact-link}.
-
-**Visitors:** we'd be glad to hear from you — [get in touch]{.contact-link}.
-
-<!-- Replace each [get in touch]{.contact-link} with [get in touch](<Google Form URL>) once the contact form exists (forms/contact.md). -->
+The series is open to anyone working on interacting systems — faculty, postdocs and students. [Join us →](../join/index.qmd)

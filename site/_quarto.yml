@@ -3,22 +3,25 @@ project:
   output-dir: _site
 
 website:
-  # Placeholder until the members' vote; it also sets the browser tab and the navbar.
-  title: "Name pending"
+  title: "Center for Mechanics of Interacting Systems"
   description: "A community at Illinois studying how distinct physical systems interact."
   navbar:
     left:
       - href: index.qmd
         text: Home
+      - href: focus-areas/index.qmd
+        text: Focus areas
       - href: people/index.qmd
         text: People
       - href: seminars/index.qmd
         text: Seminars
+      - href: join/index.qmd
+        text: Join us
   page-footer:
     left: "University of Illinois Urbana-Champaign"
     right:
       - text: "Get in touch"
-        href: seminars/index.qmd#how-to-take-part   # → the contact form, once it exists
+        href: join/index.qmd
 
 format:
   html:

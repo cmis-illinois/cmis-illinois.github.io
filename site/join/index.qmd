@@ -1,0 +1,25 @@
+---
+title: "Join us"
+---
+
+## Why take part
+
+**A field is forming where our disciplines meet, and we want to build it together.** Fluids, solids, materials and structures each grew into a field of its own; the problems where they meet have a common character, but the fields that could take them on have grown apart.
+
+::: {.dash-list}
+- **Step outside the field you already know deeply** — bring your expertise to problems no single field owns, and come back with new questions for your own work.
+- **Reconnect fields that belong together** — flow, structure, materials and design are deeply connected in the physical world, even where our disciplines have drifted apart.
+- **Open new, fundable directions** — many of the most compelling problems now sit across these boundaries; this is where you find the people to pursue them with.
+- **Help establish a cohesive field** — a shared language, joint courses, workshops and conference sessions, far easier to build together.
+- **For students** — a cross-disciplinary audience for your research, a cohort in neighboring fields, and the chance to help moderate and organize our meetings.
+:::
+
+## What it means to be a member
+
+**Membership is participation.** Faculty, postdocs and students who take part in our [seminar series](../seminars/index.qmd) are members — there's nothing to sign up for.
+
+## Get in touch
+
+Come to a seminar, or [send us a note]{.contact-link} — we'll get back to you. Illinois students: your advisor can bring you in, too.
+
+<!-- Replace [send us a note]{.contact-link} with [send us a note](<Google Form URL>) once the contact form exists (forms/contact.md). -->

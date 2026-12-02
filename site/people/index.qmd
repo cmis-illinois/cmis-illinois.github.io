@@ -1,21 +1,17 @@
 ---
 title: "People"
 listing:
-  - id: board
-    contents: board.yml
+  - id: members
+    contents: members.yml
     type: grid
     grid-columns: 3
     fields: [image, title, subtitle, description]
     image-placeholder: ../assets/person-placeholder.svg
     image-height: 220px
-    sort: false
+    sort: "title"
 ---
 
-**Members** are everyone who takes part in the seminar series, faculty and students. The **founding board** organizes the group.
+**Our members** are the faculty, postdocs and students who take part in our seminar series. [Join us →](../join/index.qmd)
 
-## Founding board
-
-::: {#board}
+::: {#members}
 :::
-
-<!-- A members section (students and faculty in the series) is added once the series starts. -->
